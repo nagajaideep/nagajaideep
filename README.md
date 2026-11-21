@@ -12,6 +12,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nagajaideepchowdary)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/jaideepchowdary2/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/nagajaideep)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=netlify&logoColor=white)](https://jaideepsportfolio.netlify.app)
 
 </div>
 
@@ -21,8 +22,8 @@
 
 - 🔬 **Researching** no-regret learning in **multi-agent systems**: simulations, controlled experiments, statistical evaluation
 - 🛠️ **Building** production-style AI systems: LLM agents with tool calling, guardrails and evaluation, on solid backends
-- 📄 **2 papers accepted** (IEEE ICSCST 2026, ISED 2026) · 1 under journal review
-- 🎯 **Open to** Software Engineering (AI/Backend) and AI/ML Research internships
+- 📄 **Published in IEEE Xplore** (first author, ICSCST 2026) · 1 more accepted (ISED 2026) · 1 under journal review
+- 🎯 **Open to** Software Engineering (AI / Backend / Full-stack) and AI/ML Research internships, **Jan – Jul 2027**
 
 ---
 
@@ -32,7 +33,7 @@
 <tr>
 <td width="50%" valign="top">
 
-#### [OpsPilot](https://github.com/nagajaideep/opspilot)
+#### [OpsPilot](https://github.com/nagajaideep/opspilot) · [🚀 Live](https://opspilot-3vu3.onrender.com)
 AI-assisted infrastructure change management. An LLM agent checks capacity, conflicts and change windows with tool calls, cites runbooks (RAG), and **can't act without human approval**.
 
 `Java 21` `Spring Boot` `React + TS` `PostgreSQL` `Docker` `CI`
@@ -51,7 +52,7 @@ Router-based **multi-agent** system: classifies intent and delegates to support,
 <tr>
 <td width="50%" valign="top">
 
-#### ShiftCV — AI Resume Transformer
+#### ShiftCV — AI Resume Transformer · [🚀 Live](https://shiftcv-1.onrender.com)
 LLM pipeline that extracts, restructures and typesets resumes into LaTeX, end to end from UI to database.
 
 `React` `FastAPI` `PostgreSQL` `Gemini 2.5`
@@ -88,7 +89,7 @@ Fine-tuned **DistilBERT** intent classifier served behind a low-latency REST API
 
 | Work | Result | Status |
 |---|---|---|
-| **BioAge-Net**: biological age from chest X-rays (ResNet-50, Grad-CAM) | MAE 4.91 yrs · R² 0.85 | ✅ Accepted, IEEE ICSCST 2026 |
+| **BioAge-Net**: biological age from chest X-rays (ResNet-50, Grad-CAM) | MAE 4.91 yrs · R² 0.85 | 📘 **Published**, IEEE Xplore (ICSCST 2026) · first author |
 | **BrainRiskNet**: tumor classification + risk stratification (CNN, ConvLSTM) | 91.1% acc · 90.98% F1 | ✅ Accepted, ISED 2026 |
 | **Urban cooling islands** (Google Earth Engine, Random Forest) | 81.7% acc · κ 0.77 | 📝 Under review, J. Water & Climate Change |
 | **Multimodal skin cancer detection** (EfficientNet + Transformer fusion) | 55th / 165 teams, ISIC MILK10k | 🧪 In preparation |
@@ -142,7 +143,8 @@ Fine-tuned **DistilBERT** intent classifier served behind a low-latency REST API
 ### 🏆 Highlights
 
 - 🥇 **1st place**, state-level project expo (AI/ML) · 🥈 **Silver medal**, academic excellence · 🌌 **Winner**, NASA Space Settlement Contest
-- 🧩 **330+ DSA problems** · CodeChef 2★ (rank 1,290 / 12,500+ in Starters 238)
+- 🧠 **Amazon ML Challenge 2026**: rank 948, 0.981 macro F0.5 (entity resolution: TF-IDF retrieval, XGBoost, XLM-R cross-encoder)
+- 🧩 **330+ DSA problems** · CodeChef 2★ (rank 1,290 / 12,500+ in Starters 238) · 🏛️ **Vice Chair, ACM MGIT chapter**
 - 🎓 DeepLearning.AI Machine Learning Specialization · Google Cloud Agentic AI Day
 
 ---
