@@ -166,10 +166,6 @@ ML audit platform: scores **6.36M transactions**, explains each flag with SHAP, 
   <img src="https://streak-stats.demolab.com?user=nagajaideep&theme=tokyonight&hide_border=true" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nagajaideep&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nagajaideep/nagajaideep/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nagajaideep/nagajaideep/output/github-snake.svg" />
