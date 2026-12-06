@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-stack+%26+AI+Software+Engineer;Spring+Boot+%2B+React+%2B+PostgreSQL+%E2%86%92+shipped+to+3%2C000%2B+users;I+build+LLM+agents+that+are+safe%2C+tested+and+explainable;Java+21+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+FastAPI+%C2%B7+PyTorch;IEEE+first-author+%C2%B7+Research+Intern+%40+IIT+Hyderabad;Open+to+SWE+%2B+AI%2FML+Research+internships+(Jan%E2%80%93Jul+2027)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=720&lines=Full-stack+%26+AI+Software+Engineer;Spring+Boot+%2B+React+%2B+PostgreSQL+%E2%86%92+shipped+to+3%2C000%2B+users;I+build+LLM+agents+that+are+safe%2C+tested+and+explainable;Java+21+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+FastAPI+%C2%B7+PyTorch;IEEE+first-author+%C2%B7+ex-Research+Intern+%40+IIT+Hyderabad+%26+IIT+Roorkee;Open+to+SWE+%2B+AI%2FML+Research+internships+(Jan%E2%80%93Jul+2027)" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/naga-jaideep-chowdary-8b6040285"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/nagajaideepchowdary"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://jaideepsportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=netlify&logoColor=00C7B7" /></a>
   <a href="mailto:jaideepchowdary2@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://opspilot-3vu3.onrender.com"><img src="https://img.shields.io/badge/OpsPilot-Live_Demo-2ea44f?style=for-the-badge&logo=render&logoColor=white" /></a>
@@ -23,13 +23,13 @@
 ```python
 class JaideepChowdary:
     education  = "B.Tech CSE (AI & ML) @ MGIT, Hyderabad · Class of 2027 · CGPA 9.24/10"
-    role       = ["Research Intern @ IIT Hyderabad", "Undergraduate Research Fellow (multi-agent systems)"]
+    role       = ["Undergraduate Research Fellow (multi-agent systems)", "ex-Research Intern @ IIT Hyderabad (Jul – Aug 2026)"]
     shipped    = "Full-stack features to 3,000+ users @ Anshap · merged open-source PRs @ Open Science Labs, Data Umbrella"
     building   = "Production-style AI systems: LLM agents + tool calling + guardrails + evals, on solid backends"
     researching = "No-regret learning in multi-agent systems"
     published  = ["IEEE Xplore, ICSCST 2026 (first author)", "ISED 2026 (accepted)", "1 journal paper under review"]
     looking_for = "SWE (AI / Backend / Full-stack) & AI/ML Research internships · Jan – Jul 2027"
-    fun_fact   = "Winner, NASA Space Settlement Contest 🌌"
+    fun_fact   = "Honorable Mention, NSS Space Settlement Contest 2021 🌌"
 ```
 
 ---
@@ -148,8 +148,8 @@ ML audit platform: scores **6.36M transactions**, explains each flag with SHAP, 
 | | Research & other roles | Where | When |
 |:-:|---|---|---|
 | 🔬 | **Undergraduate Research Fellow**: no-regret methods in multi-agent systems | Research fellowship | Aug 2026 – now |
-| 🏛️ | **Research Intern** | IIT Hyderabad | 2026 – now |
-| 🗣️ | **Tech Lead Intern**: Indic NLP pipelines | VISWAM.AI × Swecha × IIIT-H | 2025 |
+| 🏛️ | **Research Intern** | IIT Hyderabad | Jul – Aug 2026 |
+| 🗣️ | **Tech Lead Intern**: Indic NLP pipelines · 40 GB+ data, 800+ annotated image–text pairs | VISWAM.AI × Swecha × IIIT-H | May – Jul 2025 |
 | 🛰️ | **Research Intern**: geospatial ML | IIT Roorkee, CoDA Lab | Apr – May 2025 |
 
 ---
@@ -158,8 +158,8 @@ ML audit platform: scores **6.36M transactions**, explains each flag with SHAP, 
 
 | Paper | Result | Status |
 |---|---|---|
-| **BioAge-Net**: biological age from chest X-rays (ResNet-50, Grad-CAM) | MAE 4.91 yrs · R² 0.85 | 📘 IEEE Xplore, ICSCST 2026 · **first author** |
-| **BrainRiskNet**: tumor classification + risk stratification (CNN, ConvLSTM) | 91.1% acc · 90.98% F1 | ✅ Accepted, ISED 2026 |
+| **BioAge-Net**: biological age from chest X-rays (ResNet-50, Grad-CAM) | MAE 4.91 yrs · R² 0.85 · Pearson r 0.92 | 📘 IEEE Xplore, ICSCST 2026 (Saintgits, Kottayam) · **first author** |
+| **BrainRiskNet**: tumor classification + risk stratification (CNN, ConvLSTM) | 91.56% acc · 91.51% F1 | ✅ Accepted, ISED 2026 |
 | Urban cooling islands (Earth Engine, Random Forest) | 81.7% acc · κ 0.77 | 📝 Under review, J. Water & Climate Change |
 | Multimodal skin cancer detection (EfficientNet + Transformer) | 55th / 165, ISIC MILK10k | 🧪 In preparation |
 
@@ -216,7 +216,8 @@ ML audit platform: scores **6.36M transactions**, explains each flag with SHAP, 
 
 ## 🏆 Highlights
 
-- 🥇 **1st place**, state-level project expo (AI/ML) · 🥈 Silver medal, academic excellence (2nd-year CGPA 9.38) · 🌌 **Winner**, NASA Space Settlement Contest
+- 🥇 **1st place**, Project Expo at MGIT (AI/ML) · 🥉 **3rd place**, state-wide hackathon (Gesture Presentation, 2023–24) · 🥈 Silver medal, academic excellence (2nd-year CGPA 9.38)
+- 🌌 **Honorable Mention**, NSS Space Settlement Contest 2021 (Project PELLUCID)
 - 🧠 **Amazon ML Challenge 2026**: rank 948, 0.981 macro F0.5 (TF-IDF retrieval, XGBoost, XLM-R cross-encoder)
 - 🧩 350+ DSA problems · CodeChef 2★ (rank 1,290 / 12,500+) · 🏛️ Vice Chair, ACM MGIT chapter
 - 🎓 DeepLearning.AI ML Specialization · Google Cloud Agentic AI Day
