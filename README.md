@@ -23,7 +23,7 @@
 ```python
 class JaideepChowdary:
     education  = "B.Tech CSE (AI & ML) @ MGIT, Hyderabad · Class of 2027 · CGPA 9.24/10"
-    role       = ["Undergraduate Research Fellow (multi-agent systems)", "ex-Research Intern @ IIT Hyderabad (Jul – Aug 2026)"]
+    role       = ["Undergraduate Research Fellow (multi-agent systems)", "ex-Summer Research Fellow @ IIT Hyderabad (Jul – Sep 2026)"]
     shipped    = "Full-stack features to 3,000+ users @ Anshap · merged open-source PRs @ Open Science Labs, Data Umbrella"
     building   = "Production-style AI systems: LLM agents + tool calling + guardrails + evals, on solid backends"
     researching = "No-regret learning in multi-agent systems"
@@ -148,7 +148,7 @@ ML audit platform: scores **6.36M transactions**, explains each flag with SHAP, 
 | | Research & other roles | Where | When |
 |:-:|---|---|---|
 | 🔬 | **Undergraduate Research Fellow**: no-regret methods in multi-agent systems | Research fellowship | Aug 2026 – now |
-| 🏛️ | **Research Intern** | IIT Hyderabad | Jul – Aug 2026 |
+| 🏛️ | **Summer Research Fellow** (IASc-INSA-NASI SRFP): digital design & embedded clock systems | IIT Hyderabad | Jul – Sep 2026 |
 | 🗣️ | **Tech Lead Intern**: Indic NLP pipelines · 40 GB+ data, 800+ annotated image–text pairs | VISWAM.AI × Swecha × IIIT-H | May – Jul 2025 |
 | 🛰️ | **Research Intern**: geospatial ML | IIT Roorkee, CoDA Lab | Apr – May 2025 |
 
